@@ -1,1 +1,0 @@
-Hier komt de uitleg van het NXT museum bezoek
